@@ -10,12 +10,14 @@ Sou um profissional com experiência administrativa, financeira, comercial e ope
 
 | Projeto | Aplicação | Tecnologias e conceitos |
 | --- | --- | --- |
-| [Rede Balbino](https://github.com/oliveiragabrielhenriquesilva-dot/Redebalbino) | Gestão educacional e automação para nove polos e mais de 20 tutoras | Node.js, JavaScript, SQLite, indicadores |
-| [GO Negocia](https://github.com/oliveiragabrielhenriquesilva-dot/GoNegocia) | Atendimento e gestão de cobrança escolar | Node.js, SQLite, integração de sistemas |
-| [L3C Portal](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-portal) | Portal de competições esportivas | Next.js, regras de negócio |
-| [L3C Stats](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-stats) | Gestão esportiva, mesa digital e estatísticas | APIs REST, sincronização, dados em tempo real |
-| [L3C API](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-api) | Serviços de gestão esportiva | NestJS, Prisma, PostgreSQL |
+| [Rede Balbino](https://github.com/oliveiragabrielhenriquesilva-dot/Redebalbino/blob/docs/portfolio-profissional/README.md) | Gestão educacional e automação para nove polos e mais de 20 tutoras | Node.js, JavaScript, SQLite, indicadores |
+| [GO Negocia](https://github.com/oliveiragabrielhenriquesilva-dot/GoNegocia/blob/docs/portfolio-profissional/README.md) | Atendimento e gestão de cobrança escolar | Node.js, SQLite, integração de sistemas |
+| [L3C Portal](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-portal/blob/docs/portfolio-profissional/README.md) | Portal de competições esportivas | Next.js, regras de negócio |
+| [L3C Stats](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-stats/blob/docs/portfolio-profissional/README.md) | Gestão esportiva, mesa digital e estatísticas | APIs REST, sincronização, dados em tempo real |
+| [L3C API](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-api/blob/docs/portfolio-profissional/README.md) | Serviços de gestão esportiva | NestJS, Prisma, PostgreSQL |
 | FE Broadcast | Projeto em desenvolvimento para centralização de transmissões esportivas | RTMP, integração audiovisual |
+
+Os links da tabela abrem a documentação profissional pública, mantida em uma branch separada para preservar as implantações dos sistemas.
 
 Os repositórios L3C Stats e L3C API contêm documentação inicial; não representam todo o código de produção. FE Broadcast ainda não possui repositório público dedicado.
 
