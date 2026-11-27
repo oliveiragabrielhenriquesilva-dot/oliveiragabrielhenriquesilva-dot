@@ -1,16 +1,52 @@
-## Hi there 👋
+# Gabriel Oliveira
 
-<!--
-**oliveiragabrielhenriquesilva-dot/oliveiragabrielhenriquesilva-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvimento de software | Inteligência artificial | Automação de processos**
 
-Here are some ideas to get you started:
+Franca, São Paulo, Brasil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou um profissional com experiência administrativa, financeira, comercial e operacional, em transição para a engenharia de software. Desenvolvo projetos voltados à resolução de problemas reais, utilizando IA como ferramenta de apoio à prototipagem, desenvolvimento, documentação e testes.
+
+## Projetos em destaque
+
+| Projeto | Aplicação | Tecnologias e conceitos |
+| --- | --- | --- |
+| [Rede Balbino](https://github.com/oliveiragabrielhenriquesilva-dot/Redebalbino) | Gestão educacional e automação para nove polos e mais de 20 tutoras | Node.js, JavaScript, SQLite, indicadores |
+| [GO Negocia](https://github.com/oliveiragabrielhenriquesilva-dot/GoNegocia) | Atendimento e gestão de cobrança escolar | Node.js, SQLite, integração de sistemas |
+| [L3C Portal](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-portal) | Portal de competições esportivas | Next.js, regras de negócio |
+| [L3C Stats](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-stats) | Gestão esportiva, mesa digital e estatísticas | APIs REST, sincronização, dados em tempo real |
+| [L3C API](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-api) | Serviços de gestão esportiva | NestJS, Prisma, PostgreSQL |
+| FE Broadcast | Projeto em desenvolvimento para centralização de transmissões esportivas | RTMP, integração audiovisual |
+
+Os repositórios L3C Stats e L3C API contêm documentação inicial; não representam todo o código de produção. FE Broadcast ainda não possui repositório público dedicado.
+
+## Tecnologias e aprendizado
+
+**Contato prático em projetos:** JavaScript, Node.js, Next.js, NestJS, PostgreSQL, SQLite, Supabase, Git/GitHub, APIs REST e hospedagem web.
+
+**Em formação:** Python (Curso em Vídeo — Mundo 1, 40 horas concluídas), lógica de programação e engenharia de software.
+
+**Interesses de aprofundamento:** computação em nuvem, testes automatizados, agentes de IA e RAG.
+
+## Como trabalho
+
+- Identificação de problemas e levantamento de requisitos.
+- Modelagem de regras de negócio e fluxos operacionais.
+- Prototipagem e desenvolvimento com apoio de IA.
+- Validação funcional, diagnóstico de falhas e documentação.
+- Integração de sistemas e melhoria contínua de processos.
+
+## Aplicações web
+
+- [Rede Balbino](https://redebalbino.com.br)
+- [Liga 3 Colinas](https://liga3colinas.com.br)
+- [L3C Stats](https://stats.liga3colinas.com.br)
+
+## Objetivo profissional
+
+Busco oportunidades júnior em desenvolvimento de software, inteligência artificial e automação, além de QA, implantação e suporte técnico. Quero ampliar minha autonomia técnica e contribuir com soluções que gerem resultados concretos.
+
+**Software development • AI-assisted development • Business process automation**
+
+---
+
+*Os projetos envolvem desenvolvimento assistido por IA. Meu foco é combinar conhecimento de negócio, aprendizado técnico e validação de soluções. Dados operacionais e informações pessoais não devem integrar demonstrações públicas.*
