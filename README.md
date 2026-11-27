@@ -21,6 +21,13 @@ Os links da tabela abrem a documentação profissional pública, mantida em uma 
 
 Os repositórios L3C Stats e L3C API contêm documentação inicial; não representam todo o código de produção. FE Broadcast ainda não possui repositório público dedicado.
 
+## Estudos de caso e evolução técnica
+
+- [Rede Balbino — gestão e automação educacional](portfolio/rede-balbino.md)
+- [Liga 3 Colinas — regras de negócio, estatísticas e integração](portfolio/l3c-stats.md)
+- [FE Broadcast — arquitetura conceitual de transmissão](portfolio/fe-broadcast.md)
+- [Formação e evolução técnica](portfolio/aprendizado.md)
+
 ## Tecnologias e aprendizado
 
 **Contato prático em projetos:** JavaScript, Node.js, Next.js, NestJS, PostgreSQL, SQLite, Supabase, Git/GitHub, APIs REST e hospedagem web.
