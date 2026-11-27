@@ -32,7 +32,9 @@ Os repositórios L3C Stats e L3C API contêm documentação inicial; não repres
 
 **Contato prático em projetos:** JavaScript, Node.js, Next.js, NestJS, PostgreSQL, SQLite, Supabase, Git/GitHub, APIs REST e hospedagem web.
 
-**Em formação:** Python (Curso em Vídeo — Mundo 1, 40 horas concluídas), lógica de programação e engenharia de software.
+**Cursos concluídos — Curso em Vídeo:** Python 3 – Mundo 1 (40 horas) e Algoritmo (lógica de programação).
+
+**Em desenvolvimento contínuo:** engenharia de software e programação.
 
 **Interesses de aprofundamento:** computação em nuvem, testes automatizados, agentes de IA e RAG.
 
