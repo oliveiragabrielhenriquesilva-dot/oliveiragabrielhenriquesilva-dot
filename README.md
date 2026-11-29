@@ -1,50 +1,55 @@
 # Gabriel Oliveira
 
-**Desenvolvimento de software | Inteligência artificial | Automação de processos**
+**Transição de carreira para tecnologia | Automação de processos | Desenvolvimento de software**
 
-Franca, São Paulo, Brasil
+Franca, SP — Brasil
 
-Sou um profissional com experiência administrativa, financeira, comercial e operacional, em transição para a engenharia de software. Desenvolvo projetos voltados à resolução de problemas reais, utilizando IA como ferramenta de apoio à prototipagem, desenvolvimento, documentação e testes.
+Tenho experiência administrativa, financeira, comercial e operacional. Minha transição para tecnologia nasceu da necessidade de resolver problemas reais por meio de sistemas e automações. Atualmente, estudo fundamentos de programação para ampliar minha autonomia técnica.
 
-## Projetos em destaque
+## Projetos aplicados
 
-| Projeto | Aplicação | Tecnologias e conceitos |
-| --- | --- | --- |
-| [Rede Balbino](https://github.com/oliveiragabrielhenriquesilva-dot/Redebalbino/blob/docs/portfolio-profissional/README.md) | Gestão educacional e automação para nove polos e mais de 20 tutoras | Node.js, JavaScript, SQLite, indicadores |
-| [GO Negocia](https://github.com/oliveiragabrielhenriquesilva-dot/GoNegocia/blob/docs/portfolio-profissional/README.md) | Atendimento e gestão de cobrança escolar | Node.js, SQLite, integração de sistemas |
-| [L3C Portal](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-portal/blob/docs/portfolio-profissional/README.md) | Portal de competições esportivas | Next.js, regras de negócio |
-| [L3C Stats](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-stats/blob/docs/portfolio-profissional/README.md) | Gestão esportiva, mesa digital e estatísticas | APIs REST, sincronização, dados em tempo real |
-| [L3C API](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-api/blob/docs/portfolio-profissional/README.md) | Serviços de gestão esportiva | NestJS, Prisma, PostgreSQL |
-| FE Broadcast | Projeto em desenvolvimento para centralização de transmissões esportivas | RTMP, integração audiovisual |
+Projetos autorais desenvolvidos com apoio de inteligência artificial, com minha atuação na definição de requisitos, regras de negócio, implantação e validação funcional.
 
-Os links da tabela abrem a documentação profissional pública, mantida em uma branch separada para preservar as implantações dos sistemas.
+| Projeto | Problema abordado | Repositório | Documentação |
+| --- | --- | --- | --- |
+| Rede Balbino | Gestão educacional para nove polos e mais de 20 tutoras | [Repositório](https://github.com/oliveiragabrielhenriquesilva-dot/Redebalbino) | [Estudo de caso](portfolio/rede-balbino.md) |
+| GO Negocia | Atendimento e gestão de cobrança escolar | [Repositório](https://github.com/oliveiragabrielhenriquesilva-dot/GoNegocia) | [Documentação](https://github.com/oliveiragabrielhenriquesilva-dot/GoNegocia/blob/docs/portfolio-profissional/README.md) |
+| L3C Portal | Organização e divulgação de competições esportivas | [Repositório](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-portal) | [Documentação](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-portal/blob/docs/portfolio-profissional/README.md) |
+| L3C Stats | Gestão esportiva, mesa digital e estatísticas | [Documentação inicial](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-stats) | [Estudo de caso](portfolio/l3c-stats.md) |
+| L3C API | Serviços e integrações de gestão esportiva | [Documentação inicial](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-api) | [Documentação](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-api/blob/docs/portfolio-profissional/README.md) |
+| FE Broadcast | Centralização de transmissões esportivas | — | [Proposta de arquitetura](portfolio/fe-broadcast.md) |
 
-Os repositórios L3C Stats e L3C API contêm documentação inicial; não representam todo o código de produção. FE Broadcast ainda não possui repositório público dedicado.
+L3C Stats e L3C API não disponibilizam o código completo de produção. FE Broadcast é um projeto em desenvolvimento sem repositório público dedicado.
 
-## Estudos de caso e evolução técnica
+## Formação e prática técnica
 
-- [Rede Balbino — gestão e automação educacional](portfolio/rede-balbino.md)
-- [Liga 3 Colinas — regras de negócio, estatísticas e integração](portfolio/l3c-stats.md)
-- [FE Broadcast — arquitetura conceitual de transmissão](portfolio/fe-broadcast.md)
-- [Formação e evolução técnica](portfolio/aprendizado.md)
+**Cursos concluídos — Curso em Vídeo**
+- Algoritmo e lógica de programação.
+- Python 3 — Mundo 1 (40 horas).
 
-## Tecnologias e aprendizado
+**Próximos objetivos de aprendizagem**
+- Python: estruturas de controle, funções, coleções e tratamento de erros.
+- SQL: modelagem, relacionamentos, JOINs e índices.
+- Git: versionamento e histórico de desenvolvimento.
+- HTTP, APIs REST e autenticação.
+- Testes automatizados com Python e integração contínua com GitHub Actions.
 
-**Contato prático em projetos:** JavaScript, Node.js, Next.js, NestJS, PostgreSQL, SQLite, Supabase, Git/GitHub, APIs REST e hospedagem web.
+Esses objetivos representam conhecimentos a desenvolver, não certificações ou competências já dominadas.
 
-**Cursos concluídos — Curso em Vídeo:** Python 3 – Mundo 1 (40 horas) e Algoritmo (lógica de programação).
+[Registro de formação e evolução técnica](portfolio/aprendizado.md)
 
-**Em desenvolvimento contínuo:** engenharia de software e programação.
+## Projetos de estudo
 
-**Interesses de aprofundamento:** computação em nuvem, testes automatizados, agentes de IA e RAG.
+Pretendo publicar exercícios e aplicações menores, com código completo, dados fictícios, instruções de execução e testes. O objetivo é demonstrar minha evolução e conseguir explicar as decisões técnicas de cada implementação.
 
-## Como trabalho
+## Experiência aplicada
 
-- Identificação de problemas e levantamento de requisitos.
-- Modelagem de regras de negócio e fluxos operacionais.
-- Prototipagem e desenvolvimento com apoio de IA.
-- Validação funcional, diagnóstico de falhas e documentação.
-- Integração de sistemas e melhoria contínua de processos.
+- Levantamento de requisitos e organização de fluxos operacionais.
+- Definição de regras de negócio e prototipagem assistida por IA.
+- Validação funcional, identificação de falhas e documentação.
+- Implantação de sistemas e melhoria de processos.
+
+**Tecnologias presentes nos projetos:** JavaScript, Node.js, Next.js, NestJS, Prisma, SQLite, PostgreSQL, Supabase e APIs REST. O uso dessas tecnologias em projetos assistidos por IA não implica domínio independente de todas elas.
 
 ## Aplicações web
 
@@ -54,10 +59,8 @@ Os repositórios L3C Stats e L3C API contêm documentação inicial; não repres
 
 ## Objetivo profissional
 
-Busco oportunidades júnior em desenvolvimento de software, inteligência artificial e automação, além de QA, implantação e suporte técnico. Quero ampliar minha autonomia técnica e contribuir com soluções que gerem resultados concretos.
-
-**Software development • AI-assisted development • Business process automation**
+Busco oportunidades de entrada em tecnologia, especialmente implantação de sistemas, suporte, QA, automação e desenvolvimento júnior, conciliando experiência de negócio com formação técnica contínua.
 
 ---
 
-*Os projetos envolvem desenvolvimento assistido por IA. Meu foco é combinar conhecimento de negócio, aprendizado técnico e validação de soluções. Dados operacionais e informações pessoais não devem integrar demonstrações públicas.*
+*Dados pessoais e operacionais não devem integrar demonstrações públicas. Os projetos aplicados e os futuros exercícios de aprendizagem têm objetivos distintos.*
