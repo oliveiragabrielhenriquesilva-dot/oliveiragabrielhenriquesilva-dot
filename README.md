@@ -40,7 +40,15 @@ Esses objetivos representam conhecimentos a desenvolver, não certificações ou
 
 ## Projetos de estudo
 
-Pretendo publicar exercícios e aplicações menores, com código completo, dados fictícios, instruções de execução e testes. O objetivo é demonstrar minha evolução e conseguir explicar as decisões técnicas de cada implementação.
+[Sports Manager — laboratório de aprendizagem](sports-manager/README.md): API inicial de cadastro de equipes com Python, FastAPI e SQLite, criada com apoio de IA para estudo. Inclui [código](sports-manager/app.py), [testes](sports-manager/test_app.py) e [workflow de integração contínua](.github/workflows/sports-manager.yml). Os próximos exercícios incluem jogadores, partidas e classificação. O objetivo é evoluir a implementação com prática própria e explicar as decisões técnicas.
+
+## Código e validação nos projetos existentes
+
+- [Rede Balbino — código e pasta de testes](https://github.com/oliveiragabrielhenriquesilva-dot/Redebalbino/tree/main/tests).
+- [GO Negocia — testes automatizados](https://github.com/oliveiragabrielhenriquesilva-dot/GoNegocia/tree/main/test), com comando `npm test`.
+- [L3C Portal — scripts de validação](https://github.com/oliveiragabrielhenriquesilva-dot/l3c-portal/tree/main/scripts).
+
+A existência dos testes e scripts não implica que tenham sido executados ou aprovados nesta revisão.
 
 ## Experiência aplicada
 
